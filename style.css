@@ -89,7 +89,7 @@ h2{font-size:clamp(40px,5vw,66px);letter-spacing:-.045em}
 @media(max-width:900px){.nav{gap:15px}.service-grid{grid-template-columns:repeat(2,1fr)}.two-col,.process-layout{grid-template-columns:1fr;gap:50px}.work-grid{grid-template-columns:1fr 1fr}.project-card.featured{grid-column:1/-1}.cta-box{padding:45px;flex-direction:column;align-items:flex-start}}
 @media(max-width:700px){.container{width:min(100% - 28px,1160px)}.nav{display:none;position:absolute;top:76px;left:0;right:0;background:#0b0d10;border-bottom:1px solid var(--line);padding:20px;flex-direction:column;align-items:stretch}.nav.open{display:flex}.nav a{padding:10px}.menu-toggle{display:block}.hero{min-height:760px}.hero-meta{gap:18px;flex-wrap:wrap;margin-top:60px}.hero-meta div{min-width:120px}.section{padding:85px 0}.service-grid,.work-grid{grid-template-columns:1fr}.project-card.featured{grid-column:auto}.split{display:block}.small-note{margin-top:20px}.cta-box{padding:30px}.footer-top,.footer-bottom{flex-direction:column;align-items:flex-start;gap:15px}}
 .logo img {
-  width: 150px;
+  width: 120px;
   height: auto;
   display: block;
   object-fit: contain;
