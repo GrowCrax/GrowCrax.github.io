@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://growcrax.github.io/sitemap.xml
